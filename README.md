@@ -1,3 +1,19 @@
+# 🐧 Palmer Penguins Classification & Exploration App
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://penguinapp-gewrpbwmx6h4rvogkzstcu.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+An interactive machine learning and data exploration application built with **Streamlit**, **scikit-learn**, and **matplotlib** to analyze morphological measurements of Palmer Archipelago penguins.
+
+---
+
+### 🔗 Live Deployment
+Try the application live: [Palmer Penguins App on Streamlit Cloud](https://penguinapp-gewrpbwmx6h4rvogkzstcu.streamlit.app/)
+
+
+
+
 # 🐧 Palmer's Penguins Explorer
 
 An interactive Streamlit app for exploring the Palmer Archipelago penguin
