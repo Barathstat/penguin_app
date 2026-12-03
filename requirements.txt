@@ -1,0 +1,9 @@
+streamlit==1.37.0
+pandas==2.1.4
+numpy==1.26.4
+matplotlib==3.7.5
+altair==5.5.0
+seaborn==0.13.2
+scikit-learn==1.4.2
+fpdf==2.8.2
+vl-convert-python
